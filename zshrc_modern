@@ -8,7 +8,7 @@ export LSCOLORS=Exfxcxdxbxegedabagacad
 # `-g` flag -> "global", so these will expand anywhere
 alias kinit="kinit -A"
 alias h="history"
-alias -g hless="history | less"
+alias -g hless="history 1 | less"
 alias -g htail="history | tail"
 alias lsp="ls"
 alias ls="ls -Fh"
@@ -45,7 +45,7 @@ fi
 
 function hgrep () {
 if [[ $# == 1 ]]; then
-  history | grep $1 | grep -v grep
+  history 1 | grep $1 | grep -v grep
 else
   history
 fi
