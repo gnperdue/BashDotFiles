@@ -27,13 +27,13 @@ alias df="df -H"
 alias du="du -h"
 alias cmore="clear; more"
 
-# keep emacs in-window on Mac
-alias emacs="emacs -nw"
+# PATH used here is the PATH we end up with in the script
+alias chkpath="echo $PATH | tr \":\" \"\n\" | sort"
 
 # no frills Vims
 alias factoryvim="vim -u NONE -N"
-#alias essentialvim="vim -u $HOME/.essential.vim"
 alias bim="vim -u $HOME/Dropbox/UnixSettings/Vim/VimConfig/essential.vim"
+#alias essentialvim="vim -u $HOME/.essential.vim"
 
 # Functions
 function console () {
@@ -56,36 +56,9 @@ fi
 # path stuff
 export PATH=$PATH:~/PersonalScripts:~/Dropbox/UnixSettings/LocalScripts
 eval $(/opt/homebrew/bin/brew shellenv)
-# gem for jekyll, ruby stuff - problems on M1, blow this up and come back to it (2021-02-08)
-#export PATH=$PATH:/Users/perdue/.gem/ruby/2.6.0/bin
-# Haskell stuff - needs rationalization, probably
-#export PATH="$HOME/.cabal/bin:/Users/perdue/.ghcup/bin:$PATH"
-#[ -f "/Users/perdue/.ghcup/env" ] && source "/Users/perdue/.ghcup/env" # ghcup-env
 # VSCode
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 
-# Python and conda stuff
-setupminiconda3() {
-  # take anaconda out of the PATH...
-  export PATH="${PATH/\/Users\/perdue\/anaconda\/bin:/}"
-  # take miniconda3,2 out of the PATH...
-  export PATH="${PATH/\/Users\/perdue\/miniconda3\/bin:/}"
-  export PATH="${PATH/\/Users\/perdue\/miniconda2\/bin:/}"
-  # add miniconda3 to PATH
-  #export PATH="/Users/perdue/miniconda3/bin:$PATH"
-  source ~/miniconda3/etc/profile.d/conda.sh
-}
-# by DEFAULT --- set up miniconda3
-setupminiconda3
-
-#alias py3j="setupminiconda3 && conda activate py3j"              # jupyter, ipython
-
-# PATH used here is the PATH we end up with in the script
-alias chkpath="echo $PATH | tr \":\" \"\n\" | sort"
 
 # Local stuff
 source $HOME/.zshrc_local
-
-# for julia, via juliaup
-path=('/Users/perdue/.juliaup/bin' $path)
-export PATH
