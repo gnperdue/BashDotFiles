@@ -14,7 +14,7 @@ export CLAUDE_CODE_EFFORT_LEVEL=max
 export CLAUDE_CODE_DISABLE_ADAPTIVE_THINKING=1
 
 # more gcloud
-export CLOUDSDK_PYTHON="$(uv python find 3.12)"
+export CLOUDSDK_PYTHON="$(uv python find --no-project 3.12)"
 
 # set up node js
 export NVM_DIR="$HOME/.nvm"
