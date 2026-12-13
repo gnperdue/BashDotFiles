@@ -21,9 +21,8 @@
 *.tar
 *.zip
 
-# Logs and databases #
-######################
-*.log
+# Databases #
+#############
 *.sql
 *.sqlite
 
