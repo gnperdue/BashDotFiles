@@ -34,15 +34,6 @@ alias bim="vim -u $HOME/Dropbox/UnixSettings/Vim/VimConfig/essential.vim"
 #alias essentialvim="vim -u $HOME/.essential.vim"
 
 # Functions
-function console () {
-if [[ $# > 0 ]]; then
-  query=$(echo "$*"|tr -s ' ' '|')
-  tail -f /var/log/system.log|grep -i --color=auto -E "$query"
-else
-  tail -f /var/log/system.log
-fi
-}
-
 function hgrep () {
 if [[ $# == 1 ]]; then
   history 1 | grep $1 | grep -v grep
