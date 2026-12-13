@@ -11,7 +11,7 @@
         branch = true
         interactive = true
 [core]
-        excludesfile = //home//.gitignore_global
+        excludesfile = ~/.gitignore_global
 [alias]
         show-graph = log --graph --abbrev-commit --pretty=oneline
 [credential]
