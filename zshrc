@@ -56,6 +56,8 @@ fi
 # path stuff
 export PATH=$PATH:~/PersonalScripts:~/Dropbox/UnixSettings/LocalScripts
 eval $(/opt/homebrew/bin/brew shellenv)
+# completion: after brew shellenv, which adds Homebrew's completions to fpath
+autoload -Uz compinit && compinit
 # VSCode
 export PATH="$PATH:/Applications/Visual Studio Code.app/Contents/Resources/app/bin"
 
