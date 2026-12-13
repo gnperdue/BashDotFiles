@@ -26,9 +26,7 @@ alias s="source ~/.zshrc"
 alias df="df -H"
 alias du="du -h"
 alias cmore="clear; more"
-
-# PATH used here is the PATH we end up with in the script
-alias chkpath="echo $PATH | tr \":\" \"\n\" | sort"
+alias chkpath='echo $PATH | tr ":" "\n" | sort'
 
 # no frills Vims
 alias factoryvim="vim -u NONE -N"
