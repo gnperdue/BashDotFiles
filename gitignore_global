@@ -69,3 +69,5 @@ Thumbs.db
 # TensorFlow #
 ##############
 *.tfrecord
+
+**/.claude/settings.local.json
